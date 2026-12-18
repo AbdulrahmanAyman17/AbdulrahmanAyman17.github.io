@@ -8,8 +8,8 @@ try{sessionStorage.setItem('splashSeen','1')}catch(e){}
 root.classList.add('splashing');
 setTimeout(function(){
   sp.classList.add('hide');
-  setTimeout(function(){sp.remove();root.classList.remove('splashing')},650);
-},2200);
+  setTimeout(function(){sp.remove();root.classList.remove('splashing')},500);
+},1700);
 })();
 (function(){
 var btn=document.querySelector('.menu-btn'),nav=document.getElementById('links');
