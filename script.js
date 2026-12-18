@@ -1,8 +1,11 @@
 // Splash screen: shows ~2s, then fades out and is removed (skipped for reduced motion)
 (function(){
 var sp=document.getElementById('splash');if(!sp)return;
-if(matchMedia('(prefers-reduced-motion: reduce)').matches){sp.remove();return}
-var root=document.documentElement;root.classList.add('splashing');
+var root=document.documentElement;
+var seen=false;try{seen=sessionStorage.getItem('splashSeen')==='1'}catch(e){}
+if(matchMedia('(prefers-reduced-motion: reduce)').matches||seen){sp.remove();root.style.setProperty('--hero-base','0s');return}
+try{sessionStorage.setItem('splashSeen','1')}catch(e){}
+root.classList.add('splashing');
 setTimeout(function(){
   sp.classList.add('hide');
   setTimeout(function(){sp.remove();root.classList.remove('splashing')},650);
