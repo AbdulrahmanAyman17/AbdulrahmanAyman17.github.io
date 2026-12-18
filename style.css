@@ -251,9 +251,18 @@ html[dir=rtl]{--dir:-1}
 @keyframes splashOut{to{opacity:0;visibility:hidden}}
 #splash.hide{opacity:0;pointer-events:none}
 .splash-inner{padding:0 24px}
-.splash-logo{font:700 italic clamp(3.5rem,16vw,9rem)/1 'Space Grotesk',system-ui,sans-serif;color:var(--ac);letter-spacing:.35em;padding-left:.35em;opacity:0;animation:rise .6s var(--ease) .1s both}
-.splash-line{width:min(256px,60vw);height:2px;margin:24px auto 16px;background:var(--mu);opacity:0;animation:rise .6s var(--ease) .5s both}
-.splash-sub{font:400 clamp(.85rem,2.6vw,1.05rem) 'DM Sans',system-ui,sans-serif;letter-spacing:.08em;color:var(--mu);opacity:0;animation:rise .6s var(--ease) .9s both}
+.splash-logo{font:700 italic clamp(3.5rem,16vw,9rem)/1 'Space Grotesk',system-ui,sans-serif;color:var(--ac);display:inline-flex;gap:.3em;justify-content:center;letter-spacing:0}
+.splash-inner{position:relative}
+.splash-inner::before{content:"";position:absolute;left:50%;top:.1em;transform:translate(-50%,-30%);width:min(560px,80vw);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--ac-glow),transparent 65%);filter:blur(30px);opacity:0;animation:glowIn 1.3s ease .1s both;pointer-events:none}
+@keyframes glowIn{to{opacity:1}}
+.splash-logo span{display:inline-block;opacity:0;animation:dropTilt .7s cubic-bezier(.3,1.2,.4,1) both}
+.splash-logo span:nth-child(1){animation-delay:.05s}
+.splash-logo span:nth-child(2){animation-delay:.14s}
+.splash-logo span:nth-child(3){animation-delay:.23s}
+.splash-logo span:nth-child(4){animation-delay:.32s}
+@keyframes dropTilt{from{opacity:0;transform:translateY(-.9em) rotate(-7deg);filter:blur(5px)}to{opacity:1;transform:none;filter:blur(0)}}
+.splash-line{width:min(256px,60vw);height:2px;margin:24px auto 16px;background:var(--mu);opacity:0;animation:rise .6s var(--ease) .72s both}
+.splash-sub{font:400 clamp(.85rem,2.6vw,1.05rem) 'DM Sans',system-ui,sans-serif;letter-spacing:.08em;color:var(--mu);opacity:0;animation:rise .6s var(--ease) .95s both}
 html.splashing{overflow:hidden}
 
 /* ---------- Arabic ---------- */
