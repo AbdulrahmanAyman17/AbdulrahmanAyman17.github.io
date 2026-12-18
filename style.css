@@ -305,3 +305,8 @@ html[lang=ar] :is(h1,h2,h3,h4){line-height:1.45}
 .card-foot{margin-top:auto;padding-top:16px;display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .code-link{display:inline-flex;align-items:center;gap:8px;color:var(--ac);font-size:.9rem;font-weight:700;text-decoration:none;transition:color .25s var(--ease)}
 .code-link:hover,.code-link:focus-visible{color:var(--ac-hover);text-decoration:underline;text-underline-offset:4px}
+
+/* ---------- Orange glow behind the hero name ---------- */
+.hero{position:relative}
+.hero::before{content:"";position:absolute;inset-inline-start:-8%;top:-10%;width:min(620px,90%);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,var(--ac-glow),transparent 68%);filter:blur(28px);pointer-events:none;z-index:0}
+.hero>*{position:relative;z-index:1}
