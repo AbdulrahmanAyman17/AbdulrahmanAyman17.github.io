@@ -10,6 +10,7 @@ window.AR={
  "Contact": "تواصل",
  "Hi, I'm Abdulrahman Ayman.": "أهلًا، أنا عبدالرحمن أيمن.",
  "Computer Science Student | Aspiring Software Developer | Problem Solver": "طالب علوم حاسب | مطوّر برمجيات طموح | محب لحل المشكلات",
+ "Computer Science Student | Learning Full Stack": "طالب علوم حاسب | مطوّر برمجيات طموح | محب لحل المشكلات",
  "I'm a Computer Science student at Innovation University, from Mit Ghamr, Dakahlia, Egypt. I'm passionate about programming, problem solving, computer hardware, and building technology that makes a positive impact.": "أنا طالب علوم حاسب في جامعة الابتكار، من ميت غمر بالدقهلية في مصر. أحب البرمجة وحل المشكلات وعتاد الحاسب، وأطمح لبناء تقنيات ذات أثر إيجابي.",
  "Mit Ghamr, Dakahlia, Egypt": "ميت غمر، الدقهلية، مصر",
  "Explore My Projects": "استعرض مشاريعي",
