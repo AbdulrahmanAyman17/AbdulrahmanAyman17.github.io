@@ -37,7 +37,6 @@ window.AR={
  "Computational Thinking": "التفكير الحسابي",
  "Computer Hardware Basics": "أساسيات عتاد الحاسب",
  "Computer Components": "مكوّنات الحاسب",
- "Hardware Fundamentals": "أساسيات العتاد",
  "Personal Skills": "مهارات شخصية",
  "Teamwork": "العمل الجماعي",
  "Independent Learning": "التعلّم الذاتي",
