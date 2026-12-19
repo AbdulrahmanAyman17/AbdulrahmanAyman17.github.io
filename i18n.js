@@ -117,5 +117,16 @@ window.AR={
  "Course project for Physics & Electronics": "مشروع مادة Physics & Electronics",
  "A street model with 4 streetlights that switch on by themselves: a light sensor turns them on when it gets dark, a motion sensor turns them on when a car passes, then they dim again. Built with Arduino Uno, LDR and IR sensors.": "موديل شارع فيه 4 أعمدة نور بتشتغل أوتوماتيك: حساس ضوء يشغّلها لما الدنيا تظلم، وحساس حركة يشغّلها لما عربية تعدي، وبعدها تخفت لوحدها. المشروع بـ Arduino Uno وحساسات LDR وIR.",
  "View code": "الكود",
+ "Who I am, where I study, and how I learn.": "مين أنا، وبدرس فين، وإزاي بتعلم.",
+ "What I have studied and practiced so far.": "اللي درسته وجربته لحد دلوقتي.",
+ "What each one does, who it is for, and what came out of it.": "كل واحد بيعمل إيه، ولمين، وطلع منه إيه.",
+ "Courses I finished, with the issuer and the date.": "دورات خلصتها، مع الجهة والتاريخ.",
+ "Where I study, and the courses I have taken there.": "بدرس فين، والدورات اللي خدتها هناك.",
+ "Questions, project ideas, or a chance to work together.": "سؤال، فكرة مشروع، أو فرصة نشتغل مع بعض.",
+ "Outcome": "الفايدة",
+ "Lets a blind or low-vision person sense obstacles, hear printed text read out, and send an emergency alert, without holding a phone.": "تتيح للمكفوف أو ضعيف البصر الإحساس بالعوائق أمامه، وسماع النصوص المطبوعة، وإرسال تنبيه طوارئ، دون الحاجة إلى حمل هاتف.",
+ "Keeps my courses, deadlines and study hours in one place, so I can see what is due next instead of checking five things.": "بتحفظ موادي ومواعيد واجباتي وساعات مذاكرتي في مكان واحد، فأعرف اللي جاي من غير ما أفتح خمس حاجات.",
+ "Turns a list of marks into averages, letter grades and a class pass rate, so a whole class’s results can be read on one screen.": "بتحوّل قايمة الدرجات لمتوسطات وتقديرات ونسبة نجاح للفصل، فتقدر تشوف نتيجة الفصل كله في شاشة واحدة.",
+ "Streetlights that stay dim until someone needs them: they brighten for a passing car, then dim again, so the model shows where lighting power goes to waste.": "أعمدة نور تفضل خفيفة لحد ما حد يحتاجها: تنوّر لما عربية تعدي وبعدها تخفت، فالموذج يوضح فين الكهرباء بتضيع.",
  "__title": "عبدالرحمن أيمن | طالب علوم حاسب ومطوّر — بورتفوليو"
 };
