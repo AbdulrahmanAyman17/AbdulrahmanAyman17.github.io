@@ -59,6 +59,8 @@ window.AR={
  "Different operating modes": "أوضاع تشغيل مختلفة",
  "Hardware": "العتاد",
  "Sensors": "المستشعرات",
+ "OCR": "OCR",
+ "Text-to-Speech": "تحويل النص إلى كلام",
  "Camera": "الكاميرا",
  "Accessibility Technology": "تقنيات الوصول",
  "Assistive Systems": "أنظمة مساعدة",

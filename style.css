@@ -336,3 +336,79 @@ html[lang=ar] .sec-label .n{opacity:.8}
 .outcome{margin-top:14px;padding-inline-start:12px;border-inline-start:2px solid var(--ac);color:var(--tx);font-size:.95rem;line-height:1.6}
 .outcome .k{display:block;font-family:var(--hf);font-size:.7rem;letter-spacing:.18em;text-transform:uppercase;color:var(--ac);margin-bottom:4px}
 html[lang=ar] .outcome .k{letter-spacing:0;font-size:.78rem}
+
+/* ---------- PREVIEW 1: hero photo in a thin frame with the name in its top-left corner ---------- */
+.hero-photo{max-width:384px}
+.hero-photo .frame{margin:0;padding:11px 13px 13px;border:1px solid var(--bd);border-radius:var(--r);background:var(--surface)}
+.hero-photo .frame-cap{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 11px;
+  font:500 .63rem/1 var(--hf);letter-spacing:.15em;text-transform:uppercase;color:var(--mu)}
+.hero-photo .frame-name{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.hero-photo .frame .photo{border:0;border-radius:8px}
+html[lang=ar] .hero-photo .frame-cap{font-family:var(--bf);font-size:.72rem;letter-spacing:0}
+.hero-photo .frame{transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+@media (hover:hover){.hero-photo:hover .frame{transform:translateY(-4px);box-shadow:var(--shadow)}}
+.hero-photo:hover .photo{transform:none;box-shadow:none}
+@media(max-width:480px){.hero-photo .frame-cap{font-size:.6rem;letter-spacing:.12em}}
+@media(prefers-reduced-motion:reduce){.hero-photo:hover .frame{transform:none;box-shadow:none}}
+
+
+/* ---------- PREVIEW 2: projects as a numbered catalogue ---------- */
+#projects .grid.g2{display:block;counter-reset:proj}
+#projects .card.project{counter-increment:proj;display:grid;grid-template-columns:clamp(52px,7vw,108px) 1fr;
+  column-gap:clamp(14px,3vw,40px);background:transparent;border:0;border-top:1px solid var(--bd);border-radius:0;
+  padding:clamp(30px,4vw,52px) 0;min-width:0}
+#projects .card.project:first-child{border-top:0;padding-top:0}
+#projects .card.project::before{content:counter(proj,decimal-leading-zero) ".";grid-column:1;grid-row:1;align-self:start;
+  font:700 clamp(2.6rem,5.4vw,4.4rem)/0.85 var(--hf);letter-spacing:-.03em;color:var(--mu);opacity:.42;font-variant-numeric:tabular-nums}
+#projects .card.project>*{grid-column:2}
+#projects .card.project.wip{background:var(--surface);border:1px solid var(--bd);border-radius:var(--r);
+  padding:clamp(22px,3vw,34px) clamp(18px,2.6vw,32px);margin:clamp(18px,2.4vw,28px) 0}
+#projects .card.project.wip::before{opacity:.55}
+#projects .card.project:hover{transform:none;border-color:var(--bd);box-shadow:none}
+#projects .card.project .status{order:1}
+#projects .card.project h3,#projects .card.project .title-row{order:2;font-size:clamp(1.35rem,2.4vw,1.9rem);line-height:1.15}
+#projects .card.project .proj-sub{order:3;margin:6px 0 0}
+#projects .card.project .chips{order:4;margin:14px 0 0}
+#projects .card.project .art{order:5;margin:22px 0 0;width:100%;height:auto;padding:0;
+  border:1px solid var(--bd);border-radius:var(--r);overflow:hidden;background:var(--bg)}
+#projects .card.project .art img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}
+#projects .card.project .art-img{aspect-ratio:16/9}
+#projects .card.project .art-img.contain{aspect-ratio:auto}
+#projects .card.project .art-img.contain img{height:auto;object-fit:contain}
+#projects .card.project .art.contain img{object-fit:contain;object-position:center}
+#projects .card.project p,#projects .card.project .outcome,#projects .card.project h4,
+#projects .card.project .feat,#projects .card.project .card-foot{order:6}
+#projects .card.project>p{margin-top:18px;max-width:76ch}
+#projects .card.project .feat{columns:2;column-gap:32px;margin-top:14px}
+#projects .card.project .card-foot{margin-top:20px;padding-top:0}
+@media(max-width:760px){
+  #projects .card.project{grid-template-columns:1fr;padding:26px 0}
+  #projects .card.project::before{content:none}
+  #projects .card.project>*{grid-column:1}
+  #projects .card.project .status .dot{display:none}
+  #projects .card.project .status::before,#projects .card.project .title-row::before{
+    content:counter(proj,decimal-leading-zero) ".";flex:none;font:700 1rem/1 var(--hf);color:var(--mu);opacity:.8;margin-inline-end:4px}
+  #projects .card.project .feat{columns:1}
+  #projects .card.project .art{margin-top:18px}
+  #projects .card.project .art-img{aspect-ratio:16/9}
+  #projects .card.project .art-img.contain{aspect-ratio:auto}
+  #projects .card.project>p{margin-top:14px}
+  #projects .card.project .art.art-code{padding:12px 14px}
+  #projects .card.project.wip{padding:20px 16px;margin:16px 0}
+}
+
+/* ---------- Skills: tiles ---------- */
+#skills .skill-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;list-style:none;padding:0;margin:0}
+#skills .skill{display:flex;align-items:center;gap:12px;min-height:64px;padding:15px 18px;
+  border:1px solid var(--bd);border-radius:10px;background:var(--surface);min-width:0}
+#skills .skill svg{flex:none;width:22px;height:22px;fill:none;stroke:var(--ac2);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+#skills .skill span{font-size:.95rem;line-height:1.3;color:var(--tx)}
+#skills .skill{transition:border-color .25s var(--ease),transform .25s var(--ease)}
+@media (hover:hover){#skills .skill:hover{border-color:var(--ac);transform:translateY(-2px)}}
+@media(max-width:520px){
+  #skills .skill-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  #skills .skill{padding:12px 14px;gap:10px;min-height:58px}
+  #skills .skill svg{width:19px;height:19px}
+  #skills .skill span{font-size:.85rem}
+}
+@media(prefers-reduced-motion:reduce){#skills .skill:hover{transform:none}}
