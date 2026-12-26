@@ -129,5 +129,11 @@ window.AR={
  "Keeps my courses, deadlines and study hours in one place, so I can see what is due next instead of checking five things.": "بتحفظ موادي ومواعيد واجباتي وساعات مذاكرتي في مكان واحد، فأعرف اللي جاي من غير ما أفتح خمس حاجات.",
  "Turns a list of marks into averages, letter grades and a class pass rate, so a whole class’s results can be read on one screen.": "بتحوّل قايمة الدرجات لمتوسطات وتقديرات ونسبة نجاح للفصل، فتقدر تشوف نتيجة الفصل كله في شاشة واحدة.",
  "Streetlights that stay dim until someone needs them: they brighten for a passing car, then dim again, so the model shows where lighting power goes to waste.": "أعمدة نور تفضل خفيفة لحد ما حد يحتاجها: تنوّر لما عربية تعدي وبعدها تخفت، فالموذج يوضح فين الكهرباء بتضيع.",
+ "Vibe Coding with Google AI Tools": "Vibe Coding بأدوات جوجل للذكاء الاصطناعي",
+ "How to Prepare for a Career at Google": "كيف تستعد لوظيفة في Google",
+ "IEEE Student Branch · Innovation University": "فرع IEEE الطلابي · جامعة الابتكار",
+ "GDG Innovation University · Certificate of Appreciation": "GDG جامعة الابتكار · شهادة تقدير",
+ "Certificate of appreciation for attending and actively participating in the session.": "شهادة تقدير لحضور الجلسة والمشاركة الفعّالة فيها.",
+ "Certificate of attendance for the event marking the 25th anniversary of the IEEE Sensors Conference.": "شهادة حضور لفعالية بمناسبة مرور 25 عامًا على مؤتمر IEEE Sensors.",
  "__title": "عبدالرحمن أيمن | طالب علوم حاسب ومطوّر — بورتفوليو"
 };
