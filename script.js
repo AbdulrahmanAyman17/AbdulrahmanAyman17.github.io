@@ -21,7 +21,7 @@ var AR=window.AR||{},lb=document.getElementById('lang'),T0=document.title,tn=[];
 function setLang(l){var a=l==='ar',d=document.documentElement;tn.forEach(function(n){n[0].nodeValue=a?n[1].replace(/\S[\s\S]*\S|\S/,n[2]):n[1]});d.lang=l;d.dir=a?'rtl':'ltr';var ab=document.querySelector('.about-body');if(ab)ab.setAttribute('dir',a?'rtl':'ltr');document.title=a&&AR.__title?AR.__title:T0;lb.textContent=a?'English':'العربية';lb.lang=a?'en':'ar';try{localStorage.setItem('lang',l)}catch(e){}}
 lb.addEventListener('click',function(){setLang(document.documentElement.lang==='ar'?'en':'ar')});
 var sv=null;try{sv=localStorage.getItem('lang')}catch(e){}
-if((sv||(navigator.language||'').slice(0,2))==='ar')setLang('ar');
+if(sv==='ar')setLang('ar');
 // Certificate lightbox: click a certificate to view it full size on the page
 var dlg=document.getElementById('lightbox');
 document.querySelectorAll('.cert .thumb').forEach(function(a){a.addEventListener('click',function(e){var im=a.querySelector('img');if(!dlg.showModal)return;e.preventDefault();var b=dlg.querySelector('img');b.src=a.getAttribute('href');b.alt=im.alt;dlg.showModal()})});
